@@ -1,0 +1,6 @@
+{
+  "name": "PowerSuite",
+  "description": "A comprehensive system utility suite inspired by PowerToys, featuring window management, a global launcher, keyboard remapping, and advanced productivity tools built with a modern WinUI-style interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

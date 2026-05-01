@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* PowerSuite Fluent Colors (Dark Mode Defaults) */
+  --color-surface: #000000;
+  --color-surface-container: #0a0a0a;
+  --color-surface-container-high: #1c1c1c;
+  --color-surface-container-highest: #2b2b2b;
+  
+  --color-accent: #5fb2f2;
+  --color-info-bg: #34424d;
+  
+  --color-accent-light: #0063b1;
+  --color-info-bg-light: #d3e7f7;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-white antialiased font-sans;
+  }
+}
+
+.info-bar {
+  @apply bg-[var(--color-info-bg)] border-none;
+}
+
+.mica-effect {
+  @apply backdrop-blur-3xl bg-black/70;
+}
+
+.surface-stroke {
+  @apply border border-white/10;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
